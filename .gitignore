@@ -1,0 +1,29 @@
+# Generated executables and installers are distributed through GitHub Releases.
+*.exe
+*.msi
+*.dll
+*.pdb
+*.cab
+*.ddf
+/setup/build/
+/release/DriverAtlas-Setup-files/
+/setup.inf
+/setup.rpt
+
+# Local PC inventory, driver history, installer logs, and test output.
+/tests/ui-data/
+/tests/history-test-*/
+/tests/*.json
+/tests/*.txt
+*.log
+*.tmp
+
+# Local tools, credentials, and editor settings.
+.vs/
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+Thumbs.db
+Desktop.ini

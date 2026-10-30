@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Driver Atlas logo">
+  <defs><linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#347BFF"/><stop offset=".55" stop-color="#235EEB"/><stop offset="1" stop-color="#1945C7"/></linearGradient></defs>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#blue)"/>
+  <path fill="white" fill-rule="evenodd" d="M120 62H128L190 194H158L146 166H102L90 194H58Z M124 112L112 140H136Z"/>
+  <path d="M157 57C189 62 207 88 206 116" fill="none" stroke="#6FE5F5" stroke-width="12" stroke-linecap="round"/>
+  <path d="M189 108L205 129L221 106Z" fill="#6FE5F5"/>
+</svg>
